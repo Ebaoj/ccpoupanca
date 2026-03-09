@@ -1,0 +1,30 @@
+{
+  "name": "ccpoupanca",
+  "version": "1.0.0",
+  "description": "Analyze Claude Code token usage and get actionable savings tips",
+  "type": "module",
+  "bin": {
+    "ccpoupanca": "./bin/cli.js"
+  },
+  "main": "./src/index.js",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node bin/cli.js"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "token-usage",
+    "cost-optimization",
+    "cli"
+  ],
+  "author": "Joabe Cornelio",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "cli-table3": "^0.6.5",
+    "commander": "^13.1.0",
+    "figures": "^6.1.0",
+    "ora": "^8.2.0"
+  }
+}
